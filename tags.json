@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "prismz",
+  "kind": "effect",
+  "style": "multi-fx",
+  "family": "Multi",
+  "tags": [
+    "modulation",
+    "delay",
+    "reverb",
+    "looper",
+    "lo-fi",
+    "saturation",
+    "circuit-bent"
+  ],
+  "clap": [
+    "audio-effect",
+    "distortion",
+    "chorus",
+    "phaser",
+    "delay",
+    "reverb",
+    "stereo"
+  ],
+  "vst3": "Fx|Modulation|Delay|Reverb|Distortion"
+}

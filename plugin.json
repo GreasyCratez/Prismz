@@ -1,0 +1,29 @@
+{
+  "name": "Prismz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.1",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Prsm",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "PRISMZ",
+  "knobs": [
+    { "parameter": 2, "label": "Charctr" },
+    { "parameter": 9, "label": "Time" },
+    { "parameter": 13, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 5, "label": "Rate" },
+    { "parameter": 10, "label": "Diffuse" },
+    { "parameter": 14, "label": "Texture" }
+  ],
+  "file32": "VST/prismz-arm32.so",
+  "file64": "VST/prismz-arm64.so",
+  "description": "A four-module colour console: CHARACTER (drive, sweeten, fuzz, howl, swell), MOVEMENT (doubler, vibrato, phaser, tremolo, pitch), DIFFUSION (bucket-brigade echo, tape echo, reverb, a looping collage delay, reverse) and TEXTURE (filter, squash, cassette, a broken motor, interference), five effects each, chained in any of 24 orders. GESTURE records and loops your knob moves, CAPTURE is a 30-second looper and sustainer, tap or MPC tempo syncs the time effects, every module has its own volume and drift, 21 programs and a BENT page of circuit bends.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

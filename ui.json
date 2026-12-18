@@ -1,0 +1,9 @@
+{
+  "kit": "mpc-red",
+  "pages": [
+    { "name": "CONSOLE", "controls": [
+      { "param": "Tilt", "widget": "knob" }, { "param": "Rate", "widget": "knob" },
+      { "param": "Time", "widget": "knob" }, { "param": "Mix", "widget": "knob" } ] }
+  ],
+  "style": { "background": "ff1a1a14", "accent": "ffe8d21c", "text": "ffffffff", "muted": "ff6a6a6c" }
+}
